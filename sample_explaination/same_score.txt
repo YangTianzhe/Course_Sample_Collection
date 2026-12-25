@@ -1,0 +1,1 @@
+For "{assignment_name}", all assignment submissions received the same score ({score}). Thus, only the "excellent" sample is included.

@@ -1,0 +1,1 @@
+For "{assignment_name}", the "excellent" and "poor" samples received scores of {excellent} and {poor}, respectively. No separate "normal" sample is included because the sampling process yielded no distinct intermediate score.

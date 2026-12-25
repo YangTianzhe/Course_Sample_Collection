@@ -1,0 +1,1 @@
+"{assignment_name}" is used only to track attendance. Students are graded only on whether they attended class, so there are no sample submissions to include.
